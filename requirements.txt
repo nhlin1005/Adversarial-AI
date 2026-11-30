@@ -1,0 +1,10 @@
+# Runtime dependencies for CSE 425 Adversarial AI Security Lab.
+# Install a matching torch/torchvision pair using the official PyTorch
+# CUDA selector first if GPU acceleration is desired.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+Pillow>=10.0
+streamlit>=1.45
