@@ -1,0 +1,6 @@
+epsilon_255,total_images,initially_correct,attack_successes,attack_success_rate,adversarial_accuracy
+0,3925,2622,0,0.0,66.8025
+2,3925,2622,2563,97.7498,1.5032
+4,3925,2622,2576,98.2456,1.1975
+8,3925,2622,2571,98.0549,1.2994
+16,3925,2622,2568,97.9405,1.3758

@@ -1,0 +1,6 @@
+image,true_class,predicted_class,confidence,correct
+data\imagenette2-160\val\n01440764\ILSVRC2012_val_00009111.JPEG,tench,tench,0.415728,True
+data\imagenette2-160\val\n02102040\ILSVRC2012_val_00004650.JPEG,English springer,English springer,0.613963,True
+data\imagenette2-160\val\n02979186\ILSVRC2012_val_00008651.JPEG,cassette player,tape player,0.489185,False
+data\imagenette2-160\val\n03000684\ILSVRC2012_val_00004262.JPEG,chain saw,proboscis monkey,0.554704,False
+data\imagenette2-160\val\n03028079\ILSVRC2012_val_00003351.JPEG,church,fountain,0.604353,False

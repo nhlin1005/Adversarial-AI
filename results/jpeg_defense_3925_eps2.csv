@@ -1,0 +1,5 @@
+defense,jpeg_quality,epsilon_255,total_images,originally_correct,clean_accuracy_pct,adversarial_accuracy_pct,attack_success_rate_pct,recovered_count,recovery_rate_pct,lost_clean_count
+None,,2.0,3925,2622,66.8025,1.5032,97.7498,0,0.0,0
+JPEG,50,2.0,3925,2622,65.707,12.9682,80.5873,450,17.5575,109
+JPEG,75,2.0,3925,2622,66.3694,6.242,90.656,187,7.2961,68
+JPEG,90,2.0,3925,2622,67.0573,3.0064,95.4996,60,2.341,31

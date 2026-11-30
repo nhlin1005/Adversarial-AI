@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large datasets
+data/
+*.tgz
+*.tar.gz
+*.zip
+
+# Downloaded models
+models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+.conda/
+.env
+
+# IDE files
+.idea/
+.vscode/
+
+# Temporary files
+*.log

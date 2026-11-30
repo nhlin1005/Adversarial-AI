@@ -1,0 +1,6 @@
+method,seed,epsilon_255,total_images,initially_correct,correct_after,accuracy_pct,flipped_from_correct,flip_rate_pct,max_linf
+Clean,,4.0,3925,2622,2622,66.8025,0,0.0,0.0
+FGSM,,4.0,3925,2622,47,1.1975,2576,98.2456,0.0156863
+Random uniform,42,4.0,3925,2622,2673,68.1019,70,2.6697,0.01568627
+Random uniform,123,4.0,3925,2622,2677,68.2038,68,2.5934,0.0156863
+Random uniform,2026,4.0,3925,2622,2688,68.4841,60,2.2883,0.01568627
