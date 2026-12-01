@@ -16,9 +16,9 @@ The security question is: **Can an attacker make an AI system misclassify an ima
 
 FGSM generates an adversarial input using
 
-$$
-x_{\mathrm{adv}} = \operatorname{clip}_{[0,1]}\left(x + \epsilon\,\operatorname{sign}\left(\nabla_x \mathcal{L}(\theta, x, y)\right)\right).
-$$
+```math
+x_{\mathrm{adv}} = \mathrm{clip}_{[0,1]}\left(x + \epsilon\,\mathrm{sign}\left(\nabla_x \mathcal{L}(\theta, x, y)\right)\right)
+```
 
 Here, `x` is the original image, `y` is the true class, `theta` denotes model parameters, `L` is classification loss, and `epsilon` controls the allowed perturbation. `clip` keeps RGB values in `[0, 1]`.
 
